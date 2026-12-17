@@ -1,0 +1,26 @@
+---
+layout: default
+title: "Trial planner: make the most of a 24-hour XtreamGate trial"
+description: "Enter the hour your XtreamGate trial starts and get a plan for the 24 hours: setup, TV guide, the busy evening, films, a second device and a calendar reminder."
+image: /assets/img/cover-trial-planner.jpg
+permalink: /trial-planner/
+topic: true
+local_only: true
+tool_name: "Trial planner"
+---
+<div class="wrap post tool">
+  <header class="posthead"><h1>Trial planner</h1><p class="lead">A trial lasts 24 hours, and the hour you start decides what you can test. Enter it and follow the plan.</p></header>
+  <div class="toolbox">
+    <div class="two"><div><label class="l" for="st">Your trial starts</label><input type="datetime-local" id="st"></div>
+    <div><label class="l" for="ev">You usually watch from</label><select id="ev"><option value="18">18:00</option><option value="19">19:00</option><option value="20" selected>20:00</option><option value="21">21:00</option><option value="22">22:00</option></select></div></div>
+    <p class="msg" id="pm" role="status"></p>
+    <div class="acts"><button class="btn" type="button" id="ics">Add a reminder to my calendar</button><button class="btn ghost" type="button" id="pr">Print the plan</button></div>
+  </div>
+  <ol id="plan" class="plan"></ol>
+  <section class="read flat"><h2>When should I ask for the trial?</h2>
+    <p>When you are at home, in front of the screen you will use, with an hour free. If you ask for it at midnight, a third of your trial goes by while you sleep.</p>
+    <h2>Why does the evening matter?</h2><p>That is when the internet is busiest, at home and around you. If the picture is steady then, the rest of the day is easier.</p>
+    <h2>What happens at the end?</h2><p>The trial stops. No card was asked for, so nothing is charged. If you continue, choose a plan on <a href="https://xtreamgate.com">xtreamgate.com</a>. There is also a <a href="https://www.youtube.com/watch?v=NKCWUl_3nB4">short video about the trial</a>.</p></section>
+  <aside class="help"><div><h2>No trial yet?</h2><p>It needs an email address and no card.</p></div><p class="acts"><a class="btn" href="https://xtreamgate.com/freetrialiptv/">Ask for a 24-hour trial</a></p></aside>
+</div>
+<script src="/assets/planner.js?v=1" defer></script>

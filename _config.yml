@@ -1,0 +1,21 @@
+title: XtreamGate setup cards
+tagline: Choose your device and follow a few steps
+description: >-
+  Official setup cards for XtreamGate, the new name of XtreamCube: Fire TV,
+  Android TV, Samsung and LG, Apple, computers, MAG, Enigma2 and Roku.
+url: "https://xtreamgate.github.io"
+baseurl: ""
+author: XtreamGate
+lang: en
+logo: /assets/logo.png
+twitter:
+  username: Xtreamcube_com
+  card: summary_large_image
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+defaults:
+  - scope: { path: "google95cb64bd99b5cb94.html" }
+    values: { sitemap: false }

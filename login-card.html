@@ -1,0 +1,30 @@
+---
+layout: default
+title: "Login card: read your username and password without mistakes"
+description: "Zero or O, one or small L? This free card names the characters that look alike in your server, username and password, finds hidden spaces and prints. Nothing is sent."
+image: /assets/img/cover-login-card.jpg
+permalink: /login-card/
+topic: true
+local_only: true
+tool_name: "Login card"
+tail: "XtreamGate"
+---
+<div class="wrap post tool">
+  <header class="posthead"><h1>Login card</h1><p class="lead">Is it a zero or an O? Enter your login and read it one character at a time while you type it with the remote.</p></header>
+  <div class="toolbox">
+    <div class="three">
+      <div><label class="l" for="sv">Server, or the whole M3U link</label><input type="text" id="sv" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="http://example.com:8080"></div>
+      <div><label class="l" for="us">Username</label><input type="text" id="us" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
+      <div><label class="l" for="pw">Password</label><input type="text" id="pw" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
+    </div>
+    <div class="acts"><button class="btn" type="button" id="print" disabled>Print the card</button><button class="btn ghost" type="button" id="demo">Show an example</button><button class="btn ghost" type="button" id="clear">Clear</button></div>
+    <p class="msg">This page is locked so that your browser refuses to send anything from it. Nothing is saved: close the page and the login is gone.</p>
+  </div>
+  <ul id="warn" class="warn" role="status"></ul>
+  <section id="card" class="lcard" hidden aria-label="Your login card"></section>
+  <section class="read flat"><h2>How to read the card</h2>
+    <p>Capital letters sit in a filled box, numbers are underlined, and any character that is easy to confuse has its name below it. The line under each field is for reading the login aloud to someone who is holding the remote.</p>
+    <h2>Do capital letters count?</h2><p>Yes, in a username and a password: type them exactly as they are. In the server address they make no difference.</p>
+    <h2>Who can see my card?</h2><p>Only the people in the room with you. If you print it, keep it away from guests: a login works on one screen at a time, so someone else using it can stop your picture.</p></section>
+</div>
+<script src="/assets/login-card.js?v=1" defer></script>
